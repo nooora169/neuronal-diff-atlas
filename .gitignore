@@ -1,0 +1,53 @@
+# data and results
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.mtx.gz
+*.npz
+*.npy
+*.pkl
+*.parquet
+*.csv
+*.csv.gz
+*.tsv
+*.tsv.gz
+*.txt.gz
+*.gz
+*.zip
+*.rds
+*.RData
+*.xlsx
+*.sumstats*
+*.gs
+*.annot*
+*.l2.*
+*.ldcts
+*.bed
+*.bim
+*.fam
+*.genes.out
+*.genes.raw
+*.log
+*.out
+*.err
+# figures
+*.png
+*.pdf
+*.svg
+# environments and secrets
+.env
+.env.*
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# local run folders
+data/
+outputs/
+results/
+
+# shipped tables
+!hpc/compute_resources.tsv

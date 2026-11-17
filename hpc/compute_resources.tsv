@@ -1,0 +1,22 @@
+step	template	panel	cells	cpus	memory	walltime_requested	measured_runtime	unit_of_work
+munge sumstats	munge.sbatch			1	48G	3 h	not recorded	one GWAS per task
+LDSC --h2 (QC)	ldsc_h2.sbatch			1	8G	1 h	not recorded	one GWAS per task
+MAGMA annotation + pval inputs	magma_prep.sbatch			1	32G	2 h	not recorded	all traits in one job
+MAGMA gene analysis	magma_bychr.sbatch			1	8G	12 h	not recorded	one trait x one chromosome per task
+MAGMA merge + gene sets	magma_merge.sbatch			1	8G	1 h	not recorded (ran in minutes on a login node)	all traits
+LD scores	ldsc_annot.sbatch			4	32G	12 h	not recorded	one gene list, 22 chromosomes
+S-LDSC --h2-cts	ldsc_h2cts.sbatch			2	24G	12 h (6 h was enough)	0.6-8.0 min (75 runs)	one trait x 12-20 groups
+scDRS scoring object	scdrs_build.sbatch	2D + 3D cortex, one job	109,160 + 64,273	4	96G	4 h	153 s	
+scDRS scoring object		2D midbrain	828,592	8	200G	6 h	not recorded	
+scDRS scoring object		fetal (large-memory partition)	1,658,580	8	300G	8 h	516 s	
+scDRS score, 15 traits in one job		2D cortex	109,160	4	64G	10 h	6.1-6.6 h (5 runs, one per mode)	
+scDRS score, 15 traits in one job		3D cortex	64,273	4	64G	10 h	1.8-2.2 h (5 runs, one per mode)	
+scDRS score, 1 trait, 2 group columns	scdrs_score.sbatch	2D midbrain	828,592	8	160G	24 h	2.7-4.0 h (15 traits)	
+scDRS score, 1 trait, 4 group columns		2D midbrain	828,592	8	128G	12 h	5.0-8.4 h (15 traits)	
+scDRS score, 1 trait, mean-variance controls only		2D midbrain	828,592	8	128G	12 h	2.9-3.7 h (4 traits)	
+scDRS score, 1 trait	scdrs_score_bigmem.sbatch	fetal	1,658,580	16	400G	36 h	11.8 h (1 job)	
+scDRS score, 2 traits in one job		fetal	1,658,580	16	400G	36 h	22.0-22.5 h (7 jobs)	
+scDRS sensitivity, gene-set size / noLD, 1 trait	scdrs_sensitivity.sbatch	2D midbrain	828,592	8	128G	12 h	3.6-4.8 h (12 runs)	
+scDRS sensitivity, lineage cells only, 1 trait		2D midbrain subset	378,937	8	128G	12 h	1.7-2.3 h (4 runs)	
+scDRS sensitivity, 4 traits in one job		2D cortex	109,160	8	128G	12 h	1.9-2.2 h (3 runs)	
+scDRS sensitivity, 4 traits in one job		3D cortex	64,273	8	128G	12 h	0.5-0.7 h (3 runs)	

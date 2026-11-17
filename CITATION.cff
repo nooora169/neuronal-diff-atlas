@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Single cell atlas of in vitro neuronal differentiation: analysis code"
+type: software
+license: MIT
+authors:
+  - family-names: Assaf
+    given-names: Nour
+    affiliation: "Helsinki Institute of Life Science, University of Helsinki, Finland"
+preferred-citation:
+  type: article
+  title: "Single cell atlas of in vitro neuronal differentiation"
+  status: preprint
+  authors:
+    - family-names: Assaf
+      given-names: Nour
+      affiliation: "Helsinki Institute of Life Science, University of Helsinki, Finland"
+    - family-names: Puigdevall
+      given-names: Pau
+      affiliation: "Helsinki Institute of Life Science, University of Helsinki, Finland"
+    - family-names: Sundaresh
+      given-names: Adithi
+      affiliation: "Helsinki Institute of Life Science, University of Helsinki, Finland"
+    - family-names: Lampela
+      given-names: Riina
+      affiliation: "Helsinki Institute of Life Science, University of Helsinki, Finland"
+    - family-names: Shadman
+      given-names: Zeinab
+      affiliation: "Open Targets, Wellcome Genome Campus, Cambridge, United Kingdom"
+    - family-names: Hurles
+      given-names: Matthew
+      affiliation: "Wellcome Sanger Institute, Cambridge, United Kingdom; Open Targets, Wellcome Genome Campus, Cambridge, United Kingdom"
+    - family-names: Gerety
+      given-names: Sebastian
+      affiliation: "Wellcome Sanger Institute, Cambridge, United Kingdom; Open Targets, Wellcome Genome Campus, Cambridge, United Kingdom"
+    - family-names: Kilpinen
+      given-names: Helena
+      affiliation: "Helsinki Institute of Life Science, University of Helsinki, Finland; Open Targets, Wellcome Genome Campus, Cambridge, United Kingdom; Faculty of Medicine, University of Helsinki, Finland"

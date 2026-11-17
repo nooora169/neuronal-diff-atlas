@@ -1,0 +1,23 @@
+# Versions used for the atlas analyses (Python 3.12).
+numpy==2.4.6
+scipy==1.18.0
+pandas==2.3.3
+h5py==3.16.0
+anndata==0.12.18
+scanpy==1.12.1
+scikit-learn==1.9.0
+scikit-misc==0.5.2          # scanpy seurat_v3 HVGs
+statsmodels==0.14.6
+matplotlib==3.11.0
+seaborn==0.13.2
+PyYAML==6.0.3
+igraph==1.0.0
+leidenalg==0.12.0
+scdrs==1.0.2                # then: bash genetics/scdrs/patch_scdrs_numpy2.sh
+# integration (GPU environment)
+scvi-tools==1.5.1
+scarches==0.6.1
+torch>=2.6
+# snapseed: pip install "git+https://github.com/devsystemslab/snapseed.git"
+# R 4.5: tradeSeq 1.22.0, SingleCellExperiment 1.30.1, speckle 1.8.0, limma 3.64.1, edgeR 4.6.2, clusterProfiler 4.16.0, org.Hs.eg.db 3.21.0, GO.db 3.21.0
+# External: MAGMA 1.10 (+ NCBI37.3.gene.loc, g1000_eur), LDSC 1.0.1 (Python 2)
