@@ -10,6 +10,11 @@
 #
 # AFTER=<job id> makes the first job of a stage wait for another stage, e.g.
 #   AFTER=$(bash submit.sh magma | tail -1) bash submit.sh scdrs
+# Lists in $WORK/lists/ (one item per line, task i = line i): traits.txt (munged sumstats are
+# $WORK/sumstats/<trait>.sumstats.gz), gene_lists.txt (marker files incl. the background
+# markers.txt), ldcts.txt. Munge input: $WORK/prep/<trait>.tsv.gz with SNP A1 A2 P N and one
+# of Z / BETA / LOG_ODDS / OR (optionally FRQ).
+# Requested resources and measured run times per step: compute_resources.tsv.
 # Account and partition go on the command line here because #SBATCH lines cannot expand
 # variables. Every job skips work whose output already exists, so a stage can be
 # resubmitted after a failure.
