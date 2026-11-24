@@ -4,9 +4,6 @@ Train one scPoli model on the whole object (no reference/query split) and write
 the latent as obsm["X_scpoli"], with neighbors, Leiden and UMAP computed on it.
 Only the latent is used; no label prediction.
 
-    python scpoli_integration.py --h5ad atlas.h5ad --out-dir results/ \
-        --condition-keys batch --cell-type-keys level_1 level_2 level_3
-
 Outputs in --out-dir: scpoli_model/, integrated.h5ad, integrated_with_umap.h5ad,
 params.json.
 """
